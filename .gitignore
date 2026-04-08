@@ -1,0 +1,12 @@
+﻿[Bb]in/
+[Oo]bj/
+.idea/
+*.sln.iml
+*.DotSettings.user
+.vs/
+*.user
+*.userosscache
+*.sln.doccache
+.DS_Store
+*.log
+*.cache
